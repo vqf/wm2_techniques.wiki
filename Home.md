@@ -2,6 +2,7 @@
 
 * Digestive tract:
    - Epidemiological / Clinical database design and management
+   - Data imputation: genotypes, HLA alleles, epidemiological/biomarkers data (MICE)
    - Survival / Prognosis analysis 
    - Epigenomics (arrays): DNA methylation analysis
    - Genomics (gene panels, arrays, NGS): DNA variants statistical association analysis
