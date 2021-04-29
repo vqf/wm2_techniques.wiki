@@ -1,6 +1,7 @@
 ## WM2
 
-* Digestive tract
+* Digestive tract:
+   - Epigenomics (arrays): DNA methylation analysis
 
 * Breast cancer
 
