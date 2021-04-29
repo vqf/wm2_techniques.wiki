@@ -1,7 +1,11 @@
 ## WM2
 
 * Digestive tract:
+   - Clinical database design and management
+   - Survival statistical analysis
    - Epigenomics (arrays): DNA methylation analysis
+   - Genomics (gene panels, arrays, NGS): DNA variants statistical association analysis
+   - 
 
 * Breast cancer
 
