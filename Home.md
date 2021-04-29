@@ -1,11 +1,15 @@
 ## WM2
 
 * Digestive tract:
-   - Clinical database design and management
-   - Survival statistical analysis
+   - Epidemiological / Clinical database design and management
+   - Survival / Prognosis analysis 
    - Epigenomics (arrays): DNA methylation analysis
    - Genomics (gene panels, arrays, NGS): DNA variants statistical association analysis
-   - 
+   - Microbiome (16S & shotgun sequencing)
+   - Detection of microbial sequences in tumor samples
+   - Integration of omics and non-omics data
+   - Advanced statistical methods: 
+     + Bayesian kernel-based regression, LASSO, ENET, Ridge regression, Random Forests...
 
 * Breast cancer
 
