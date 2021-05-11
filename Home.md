@@ -17,6 +17,13 @@
 * Respiratory tract
 
 * Hematological
+   - Genomics (gene panels, WES, WGS, arrays): Variant calling, prioritization and statistical analysis, identification of structural variants.
+   - Transcriptomics (RNA-Seq): expression quantification, statistical analysis and functional characterization of gene markers.
+   - Cytometry: pre-processing, identification and quantification of cell populations.
+   - Single-Cell (NGS): demultiplexing, alignment, dimensional reduction, clustering, trajectory analysis, pseudotime prediction, identification of markers, identification of somatic variants.
+   - VDJ recombination (NGS): characterization of VDJ clones.
+   - Epigenomics (NGS): Peaks identification and functional analysis.
+   - Software development: development of scientific applications.
 
 * Low-prevalence
 
