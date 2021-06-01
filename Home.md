@@ -2,10 +2,13 @@
 
 * Digestive tract:
    - Epidemiological / Clinical database design and management
+   - Variant database design and management. Design and implementation of web-based tools
    - Data imputation: genotypes, HLA alleles, epidemiological/biomarkers data (MICE)
    - Survival / Prognosis analysis 
    - Epigenomics (arrays): DNA methylation analysis
    - Genomics (gene panels, arrays, NGS): DNA variants statistical association analysis
+   - Genomics (gene panels, WES, NGS): molecular barcoding and duplex sequencing, variant calling, variant prioritization and classification, identification of structural variants, mutational signatures.
+   - Transcriptomics (RNA-Seq): identification and quantification of canonical and aberrants transcripts, expression quantification, gene set enrichment analysis. 
    - Microbiome (16S & shotgun sequencing)
    - Detection of microbial sequences in tumor samples
    - Integration of omics and non-omics data
